@@ -1,0 +1,74 @@
+body {
+    font-family: Helvetica;
+    margin: 0;
+    padding: 0;
+}
+
+#lewy {
+    background-color: Navy;
+    color: white;
+    width: 25%;
+    height: 700px;
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#pp1 {
+    background-color: RoyalBlue;
+    height: 100px;
+    width: 75%;
+    float: right;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#pp2 {
+    background-color: SteelBlue;
+    height: 300px;
+    width: 75%;
+    float: right;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#pp3 {
+    background-color: RoyalBlue;
+    height: 300px;
+    width: 75%;
+    float: right;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    background-color: SteelBlue;
+    text-align: center;
+    padding: 20px;
+    clear: both;
+}
+
+h1 {
+    letter-spacing: 5px;
+}
+
+form {
+    margin: 30px;
+    line-height: 3;
+}
+
+form:hover {
+    background-color: DeepSkyBlue;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+#pp3 img {
+    max-width: 90%;
+    max-height: 90%;
+}
